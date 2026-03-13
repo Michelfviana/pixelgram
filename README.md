@@ -17,6 +17,7 @@ O usuário pode carregar uma imagem, escolher um dos 4 filtros disponíveis, vis
 ## Filtros implementados
 
 ### 1. ⬜ Preto e Branco (Grayscale)
+
 Converte a imagem colorida para tons de cinza usando a fórmula de **luminância ponderada ITU-R BT.601**:
 
 ```
@@ -30,6 +31,7 @@ Essa ponderação respeita a sensibilidade do olho humano às diferentes frequê
 ---
 
 ### 2. ◼ Alto Contraste (Binarização)
+
 Transforma a imagem em preto e branco puro (binário) com base em um **valor de limiar** definido pelo usuário via slider (0–255).
 
 - Pixels com luminância **≥ limiar** → branco (255)  
@@ -40,6 +42,7 @@ Transforma a imagem em preto e branco puro (binário) com base em um **valor de 
 ---
 
 ### 3. 📷 Vintage / Sépia
+
 Cria um efeito de fotografia antiga por meio de uma **transformação matricial** nos canais de cor:
 
 ```
@@ -53,6 +56,7 @@ O canal azul é reduzido em 30% para reforçar o tom quente e envelhecido caract
 ---
 
 ### 4. ✏️ Desenho / Cartoon
+
 Simula um esboço a lápis usando **detecção de bordas Canny**:
 
 1. Conversão para escala de cinza
@@ -76,17 +80,20 @@ Tkinter já vem incluído na instalação padrão do Python — não precisa ins
 ## Instalação e execução
 
 **1. Clone ou baixe o projeto:**
+
 ```bash
-git clone https://github.com/seu-usuario/pixelgram.git
+git clone https://github.com/Michelfviana/pratica_1.git
 cd pixelgram
 ```
 
 **2. Instale as dependências:**
+
 ```bash
 pip install opencv-python Pillow
 ```
 
 **3. Execute:**
+
 ```bash
 python filtros_app.py
 ```
