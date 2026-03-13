@@ -82,7 +82,7 @@ Tkinter já vem incluído na instalação padrão do Python — não precisa ins
 **1. Clone ou baixe o projeto:**
 
 ```bash
-git clone https://github.com/Michelfviana/pratica_1.git
+git clone https://github.com/Michelfviana/pixelgram.git
 cd pixelgram
 ```
 
